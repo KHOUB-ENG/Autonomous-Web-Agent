@@ -1,0 +1,19 @@
+# Environment & secrets
+.venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime output: keep the folders and the sample image, ignore generated files.
+workspace/*
+!workspace/.gitkeep
+data/*
+!data/sample_chart.png
